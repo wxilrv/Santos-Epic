@@ -1,0 +1,889 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* HERO SECTION */
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'inter', sans-serif;
+    background-color: #0a0b0d;
+    color: #ffffff;
+}
+h1, h2 {
+    font-family: 'chakra Petch', sans-serif;
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+h3{
+    font-size: 32px;
+}
+
+span{
+    color: #ccff00;
+}
+header{
+    background-image: url(../hero\ section\ Epic\ Santos.png);
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px, 60px;
+}
+nav .fa-bars{
+    display: none;
+}
+.nav-group-left,
+.nav-group-right{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding-left: 60px;
+}
+.nav-group-left{
+    text-decoration: none;
+
+}
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    margin-right: 25px;
+}
+.logo img{
+    height: 70px;
+}
+.CTA{
+    background-color: #ccff00;
+    border-radius: 15px;
+    padding: 10px 10px;
+    color: black;
+}
+.hero-content{
+    padding: 0px 60px 80px 60px;
+    height: 600px;
+}
+.hero-text-box{
+    width: 550px;
+}
+.hero-badge{
+    color: #ccff00;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 15px;
+}
+.text-neon{
+    color: #ccff00;
+}
+.hero-description{
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cccccc;
+    margin-bottom: 35px;
+}
+.cta{
+    background-color: #ccff00;
+    color: #000000;
+    text-decoration: none;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    width: 311px;
+}
+/* SECCION EVENTO */
+.concepto{
+    background-color: #0A0F1D;
+    color: white;
+    text-align: center;
+    position: relative;
+    padding-top: 50px;
+}
+
+.backround-concepto{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(../fondo\ event\ section.png);
+    background-size: cover;
+    background-position: center;
+    opacity: 0.2;
+    z-index: -0;
+    pointer-events: none;
+}
+#badge-evento{
+    color: #ccff00;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+#green-part{
+    color: #ccff00;
+}
+#text-event{
+    width: 600px;
+    margin: 20px auto 40px auto;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 417px;
+    border: 1px solid #ccff00;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 550px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10;
+}
+.card img{
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    display: block;
+}
+.titles-evento{
+    color: #ccff00;
+    margin-top: 40px;
+}
+.text-card{
+    margin-top: 40px;
+    width: 50%;
+    text-align: center;
+}
+/* SECCION TRILOGIA */
+/* ETAPA 1 */
+.trilogy{
+    background-color: #0A0F1D;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.backround-trilogy{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(../fondo\ event\ section.png);
+    background-size: cover;
+    background-position: center;
+    opacity: 0.2;
+    z-index: 10;
+    pointer-events: none;
+}
+.badge-trilogy{
+    color: #ccff00;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+#main-trilogy-text{
+    width: 400px;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+    padding: 20px 0px;
+}
+.content-trilogy{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: 900px;
+}
+.text-trilogy{
+    background-image: url(../buena\ vista.png);
+    background-size: cover;
+    background-position: center;
+    text-align: left;
+    padding: 30px;
+    width: 100%;
+    height: 600px;
+    z-index: 10;
+    outline: #ccff00 solid;
+}
+#num-etapa{
+    color: #ccff00;
+    font-size: 12px;
+}
+#sec-title{
+    color: #ccff00;
+}
+
+#sec-text{
+    width: 300px;
+    padding: 20px 0px;
+}
+ul{
+    list-style: none;
+    font-size: 16px;
+    line-height: 2;
+}
+/* ETAPA 2 */
+.trilogy2{
+    background-color: #0A0F1D;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.backround-trilogy2{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(../fondo\ event\ section.png);
+    background-size: cover;
+    background-position: center;
+    opacity: 0.2;
+    z-index: 10;
+    pointer-events: none;
+}
+.badge-trilogy2{
+    color: #ccff00;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+#main-trilogy2-text{
+    width: 400px;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+    padding: 20px 0px;
+}
+.content-trilogy2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: 900px;
+}
+.text-trilogy2{
+    background-image: url(../La\ Trinidad.png);
+    background-size: cover;
+    background-position: center;
+    text-align: left;
+    padding: 30px;
+    width: 100%;
+    height: 600px;
+    z-index: 10;
+    outline: #ccff00 solid;
+}
+#num-etapa2{
+    color: #ccff00;
+    font-size: 12px;
+}
+#sec-title2{
+    color: #ccff00;
+}
+
+#sec-text2{
+    width: 300px;
+    padding: 20px 0px;
+}
+ul{
+    list-style: none;
+    font-size: 16px;
+    line-height: 2;
+}
+/* ETAPA 3 */
+.trilogy3{
+    background-color: #0A0F1D;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.backround-trilogy3{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(../fondo\ event\ section.png);
+    background-size: cover;
+    background-position: center;
+    opacity: 0.2;
+    pointer-events: none;
+}
+.badge-trilogy3{
+    color: #ccff00;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+#main-trilogy-text3{
+    width: 400px;
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+    padding: 20px 0px;
+}
+.content-trilogy3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: 900px;
+}
+.text-trilogy3{
+    background-image: url(../Caraigres.png);
+    background-size: cover;
+    background-position: center;
+    text-align: left;
+    padding: 30px;
+    width: 100%;
+    height: 600px;
+    z-index: 10;
+    outline: #ccff00 solid;
+}
+#num-etapa3{
+    color: #ccff00;
+    font-size: 12px;
+}
+#sec-title3{
+    color: #ccff00;
+}
+
+#sec-text3{
+    width: 300px;
+    padding: 20px 0px;
+}
+ul{
+    list-style: none;
+    font-size: 16px;
+    line-height: 2;
+}
+/* SECCION SANTOS */
+.santos_content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.santos-experience{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+.santos-experience h2{
+    position: absolute;
+    z-index: 10;
+    padding-top: 50px;
+    color: #ccff00;
+}
+.first_card_santos{
+    background: url(../img1santos.png);
+    width: 425px;
+    height: 442px;
+    display: flex;
+    flex-direction: column;
+    padding: 49px 17px;
+    position: relative;
+    justify-content: flex-end;
+}
+.first_card_santos h3, #badge{
+    color: #ccff00;
+}
+.second_card_santos{
+    background: url(../img2santos.png);
+    width: 425px;
+    height: 442px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 49px 17px;
+}
+.second_card_santos h3, #badge{
+    color: #ccff00;
+}
+.Center_card_santos{
+    background: url(../imgcentersantos.png);
+    width: 425px;
+    height: 884px;
+    display: flex;
+    flex-direction: column;
+    padding: 49px 17px;
+    justify-content: flex-end;
+}
+.Center_card_santos h3, #badge{
+    color: #ccff00;
+}
+.three_card_santos{
+    background: url(../img3santos.png);
+    width: 425px;
+    height: 442px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 49px 17px;
+}
+.three_card_santos h3, #badge{
+    color: #ccff00;
+}
+.fourth_card_santos{
+    background: url(../img4santos.png);
+    width: 425px;
+    height: 442px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 49px 17px;
+}
+.fourth_card_santos h3, #badge{
+    color: #ccff00;
+}
+/* SECCION FAN ZONE */
+
+.fan-zone{
+    background-image: url(../Fan\ Zone.png);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 900px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+    gap: 20px;
+    align-items: center;
+    }
+.fanzone-content{
+    display: flex;
+    gap: 10px;
+    width: 90%;
+    margin: 20px auto 0 auto;
+    flex-wrap: wrap;
+    height: 400px;
+}
+#img-fanzone{
+    background-image: url(../img2fanzone.png);
+    background-position: center;
+    background-size: cover;
+    border: 2px solid #ccff00;
+    min-height: 300px;
+    width: 513px;
+}
+.fanzone-content article{
+    border: 2px solid #ccff00;
+    padding: 10px;
+    flex: 1;
+    text-align: left;
+}
+.first-block,
+.second-block{
+    display: flex;
+    padding: 25px 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+.first-block p,
+.second-block p{
+    flex: 1;
+    font-size: 32px;
+}
+.fa-screwdriver-wrench{
+    color: #ccff00;
+    font-size: 30px;
+}
+.fa-briefcase-medical{
+    color: #ccff00;
+}
+.fa-burger{
+    color: #ccff00;
+}
+.fa-trophy{
+    color: #ccff00;
+}
+.patrocinadores{
+    display: flex;
+    justify-content: space-between;
+}
+/* SECCION JERSEY */
+.jersey-section{
+    background-image: url(../jersey\ section.png);
+    width: 1440px;
+    height: 1024px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 386px;
+    align-items: center;
+}
+
+#jersey-text{
+    font-size: 13px;
+    color: #ccff00;
+    font-family: 'Chakra Petch',sans-serif;
+}
+#jersey-title{
+    font-size: 64px;
+    color: #ccff00;
+    font-family: 'Chakra Petch',sans-serif;
+}
+/* FORMULARIO */
+/* PASO 1 */
+.inscripcion {
+    position: relative;
+    overflow: hidden;
+    padding: 60px 20px;
+    font-family: Arial, sans-serif;
+}
+.imgformulario {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../formulario\ \(2\).png);
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+
+.contenido-inscripcion {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.contenido-inscripcion h1 {
+    color: #e8ff00;
+    font-size: 60px;
+    font-weight: 900;
+    text-align: center;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.contenido-inscripcion h2 {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 40px 0 15px;
+}
+
+.form-inscripcion {
+    border: 2px solid #e8ff00;
+    border-radius: 12px;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.form-inscripcion input,
+.form-inscripcion select {
+    width: 100%;
+    padding: 14px;
+    background: transparent;
+    border: 1.5px solid #e8ff00;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 18px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.form-inscripcion input::placeholder {
+    color: #fff;
+}
+
+.form-inscripcion select option {
+    color: #000;
+}
+
+.form-inscripcion button {
+    grid-column: span 2;
+    justify-self: center;
+    background: #e8ff00;
+    color: #000;
+    border: none;
+    padding: 16px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+/* CONTINUACION DE PAGO */
+/* PASO 2 */
+.inscripcion {
+    position: relative;
+    overflow: hidden;
+    padding: 60px 20px;
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+.imgcontinuacion {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../imgcontinuacion.png;);
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+
+.contenido-inscripcion {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contenido-inscripcion h2 {
+    color: #e8ff00;
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    margin: 0 0 25px;
+}
+
+.metodos-pago {
+    border: 2px solid #e8ff00;
+    border-radius: 12px;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.metodo {
+    background: #e8ff00;
+    color: #000;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+.metodo input {
+    display: none;
+}
+
+.metodo i {
+    font-size: 32px;
+    color: #000;
+    min-width: 35px;
+    text-align: center;
+}
+
+.label-referencia {
+    display: block;
+    color: #fff;
+    font-weight: 800;
+    font-size: 20px;
+    text-align: center;
+    margin: 30px 0 10px;
+}
+
+.campo-referencia {
+    max-width: 450px;
+    margin: 0 auto;
+    border: 1.5px solid #e8ff00;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.campo-referencia input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 18px;
+}
+
+.campo-referencia i {
+    font-size: 28px;
+    color: #e8ff00;
+}
+
+.resumen {
+    max-width: 450px;
+    margin: 30px auto 0;
+    border: 1.5px solid #e8ff00;
+    border-radius: 8px;
+    padding: 15px 20px;
+    color: #fff;
+}
+
+.resumen-titulo {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.resumen .linea {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 4px 0;
+}
+
+.resumen .total {
+    border-top: 1px solid #e8ff00;
+    margin-top: 8px;
+    padding-top: 8px;
+    font-weight: 800;
+}
+
+.btn-pagar {
+    display: block;
+    margin: 25px auto 0;
+    background: #e8ff00;
+    color: #000;
+    border: none;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 800;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn-pagar i {
+    font-size: 14px;
+    margin-left: 5px;
+}
+.inscripcion .texto_metodo{
+    color: black;
+}
+.Paso3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+.Paso3 .fa-circle-check{
+    font-size: 100px;
+    top: 50px;
+    color: white;
+}
+.Paso3 i{
+    width: 100px;
+    height: 100px;
+}
+.Paso3 .quater .titles-paso3 p{
+    font-size: 16px;
+}
+section .quater{
+    border: 2px solid #ccff00;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+section .quater .titles-paso3{
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.Paso3 .quater .fa-bicycle{
+    font-size: 100px;
+    color: #ccff00;
+}
+.Paso3 ,.quater .fa-qrcode{
+    font-size: 100px;
+    color: white;
+}
+.titles-paso3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Paso3 .blur{
+    filter: blur(12px);
+    opacity: 0.7;
+    width: 80%;
+    height: 100px;
+    pointer-events: none;
+    z-index: -0;
+    position: absolute;
+    overflow: hidden;
+    top: 100px;
+}
+section .return{
+    border: 2px solid #ccff00;
+    padding: 20px;
+    border-radius: 10px;
+}
+section .return{
+    font-size: 20px;
+}
+footer{
+    display: flex;
+    background-color: #ccff00;
+    justify-content: space-between;
+    padding: 20px 40px;
+    color: black;
+    flex-wrap: wrap;
+}
+footer img{
+    width: 100px;
+}
+footer .nav-footer{
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (max-width:991px){
+    html{
+        font-size: 12px;
+    }
+    header nav .menu-btn i{
+        display: inline-block
+    }
+}
